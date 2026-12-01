@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "VidyaAI",
+    "slug": "vidyaai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B1622",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#0B1622" },
+    "android": {
+      "package": "com.vidyaai.portal",
+      "versionCode": 1,
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0B1622" },
+      "permissions": ["INTERNET"]
+    }
+  }
+}
